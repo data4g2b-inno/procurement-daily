@@ -169,6 +169,7 @@
 
   function fail(message) {
     app.innerHTML = `<div class="empty">${message}</div>`;
+    if (!data) document.getElementById("period").textContent = "";
   }
 
   function render() {
